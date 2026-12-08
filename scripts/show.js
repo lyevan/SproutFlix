@@ -29,9 +29,9 @@ const loadShowData = async () => {
 };
 
 if (showType === "movie") {
-  embedUrl = `https://vidsrc.to/embed/movie?tmdb=${showId}&ds_lang=en`;
+  embedUrl = `https://vidsrc.to/embed/movie/${showId}`;//https://vidsrc.to/embed/tv/${showId}/${season}/${episode}
 } else {
-  embedUrl = `https://vidsrc.to/embed/tv?tmdb=${showId}&season=${season}&episode=${episode}&ds_lang=en`;
+  embedUrl = `https://vidsrc.to/embed/tv/${showId}/${season}/${episode}`;
 }
 
 const createSkeletonEpisodeCards = (episodeCount = 12) => {
